@@ -56,7 +56,7 @@
 
 | Artefato | Descrição | Essência | Link |
 |---|---|---|---|
-| **Vestigios** <sub>`boss project`</sub> | Ecossistema full-stack de RPG: app web, sistema complementar e API. | `TypeScript` `Next.js` `Node.js` | [app](https://github.com/frosttlink/vestigios-rpg) · [system](https://github.com/frosttlink/vestigios-system) · [api](https://github.com/frosttlink/vestigios-api) |
+| **Vestigios** <sub>`boss project`</sub> | Ecossistema full-stack de RPG: app web, sistema complementar e API. | `TypeScript` `Next.js` `Node.js` | [app](https://github.com/frosttlink/vestigios-rpg) · [system](https://github.com/frosttlink/vestigios-system)|
 | **Webhook Inspector** <sub>`tool`</sub> | Captura e inspeção de webhooks em tempo real, com tooling para agilizar handlers. | `TypeScript` `Node.js` `Next.js` | [repo](https://github.com/frosttlink/webhook-inspector) |
 | **Flashcards ENEM** <sub>`quest`</sub> | Jogo de flashcards para estudo do ENEM (Humanas, Natureza, Linguagens e Matemática). | `HTML` `CSS` `JavaScript` | [repo](https://github.com/frosttlink/flashcards-enem) |
 | **Coffee Shop** <sub>`shop`</sub> | SPA de e-commerce de cafés: catálogo, carrinho, checkout e confirmação. | `React` `TypeScript` `Vite` | [repo](https://github.com/frosttlink/coffee-shop) |
