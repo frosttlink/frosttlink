@@ -21,7 +21,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Origin-S%C3%A3o%20Paulo%2C%20BR-0a0f14?style=flat-square&labelColor=0a0f14&color=2f4f63" />
-  <img src="https://img.shields.io/badge/Status-open%20to%20remote-0a0f14?style=flat-square&labelColor=0a0f14&color=2f4f63" />
+  <img src="https://img.shields.io/badge/Status-open%20to%20work-0a0f14?style=flat-square&labelColor=0a0f14&color=2f4f63" />
   <img src="https://img.shields.io/badge/Class-Full--Stack%20Web-0a0f14?style=flat-square&labelColor=0a0f14&color=2f4f63" />
 </div>
 
@@ -227,7 +227,7 @@
 <br/>
 
 <div align="center">
-  <sub>☾ &nbsp; <code>São Paulo, BR</code> &nbsp;·&nbsp; <code>open to remote</code> &nbsp;·&nbsp; <a href="https://frostdev.vercel.app/">frostdev.vercel.app</a> &nbsp; ☾</sub>
+  <sub>☾ &nbsp; <code>São Paulo, BR</code> &nbsp;·&nbsp; <code>open to work</code> &nbsp;·&nbsp; <a href="https://frostdev.vercel.app/">frostdev.vercel.app</a> &nbsp; ☾</sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a5a6a,35:1a2a36,70:0a1018,100:02040a&height=120&section=footer" width="100%" alt="footer" />
