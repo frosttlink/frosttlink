@@ -11,8 +11,9 @@
 <br/><br/>
 
 <a href="https://frostdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-frostdev.vercel.app-0a0f14?style=for-the-badge&logo=vercel&logoColor=9ec5d9&labelColor=0a0f14" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/lleoalves/"><img src="https://img.shields.io/badge/LinkedIn-lleoalves-0a0f14?style=for-the-badge&logo=linkedin&logoColor=9ec5d9&labelColor=0a0f14" alt="LinkedIn" /></a>
 <a href="mailto:lleonh.alves@gmail.com"><img src="https://img.shields.io/badge/Email-lleonh.alves%40gmail.com-0a0f14?style=for-the-badge&logo=gmail&logoColor=9ec5d9&labelColor=0a0f14" alt="Email" /></a>
+<br/>
+<a href="https://www.linkedin.com/in/lleoalves/"><img src="https://img.shields.io/badge/LinkedIn-lleoalves-0a0f14?style=for-the-badge&logo=linkedin&logoColor=9ec5d9&labelColor=0a0f14" alt="LinkedIn" /></a>
 
 </div>
 
